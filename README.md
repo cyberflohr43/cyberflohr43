@@ -2,8 +2,6 @@
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na UNIP
 🔐 Interesse principal em **Cibersegurança** e **Desenvolvimento Backend**
-📱 Aprendendo também **desenvolvimento mobile** com Kotlin
-
 ---
 
 ### 🛠️ Stack e ferramentas
